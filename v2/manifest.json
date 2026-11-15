@@ -1,0 +1,1101 @@
+{
+ "back.png": {
+  "bytes": 2733,
+  "size": [
+   300,
+   500
+  ]
+ },
+ "cards/cups_01.jpg": {
+  "bytes": 54492,
+  "size": [
+   280,
+   483
+  ]
+ },
+ "cards/cups_01_r.jpg": {
+  "bytes": 59303,
+  "size": [
+   280,
+   483
+  ]
+ },
+ "cards/cups_02.jpg": {
+  "bytes": 54205,
+  "size": [
+   280,
+   484
+  ]
+ },
+ "cards/cups_02_r.jpg": {
+  "bytes": 59318,
+  "size": [
+   280,
+   484
+  ]
+ },
+ "cards/cups_03.jpg": {
+  "bytes": 59962,
+  "size": [
+   280,
+   481
+  ]
+ },
+ "cards/cups_03_r.jpg": {
+  "bytes": 63478,
+  "size": [
+   280,
+   481
+  ]
+ },
+ "cards/cups_04.jpg": {
+  "bytes": 53374,
+  "size": [
+   280,
+   480
+  ]
+ },
+ "cards/cups_04_r.jpg": {
+  "bytes": 53604,
+  "size": [
+   280,
+   480
+  ]
+ },
+ "cards/cups_05.jpg": {
+  "bytes": 39855,
+  "size": [
+   280,
+   479
+  ]
+ },
+ "cards/cups_05_r.jpg": {
+  "bytes": 42718,
+  "size": [
+   280,
+   479
+  ]
+ },
+ "cards/cups_06.jpg": {
+  "bytes": 64012,
+  "size": [
+   280,
+   482
+  ]
+ },
+ "cards/cups_06_r.jpg": {
+  "bytes": 68000,
+  "size": [
+   280,
+   482
+  ]
+ },
+ "cards/cups_07.jpg": {
+  "bytes": 58931,
+  "size": [
+   280,
+   484
+  ]
+ },
+ "cards/cups_07_r.jpg": {
+  "bytes": 63500,
+  "size": [
+   280,
+   484
+  ]
+ },
+ "cards/cups_08.jpg": {
+  "bytes": 47889,
+  "size": [
+   280,
+   482
+  ]
+ },
+ "cards/cups_08_r.jpg": {
+  "bytes": 51775,
+  "size": [
+   280,
+   482
+  ]
+ },
+ "cards/cups_09.jpg": {
+  "bytes": 59893,
+  "size": [
+   280,
+   482
+  ]
+ },
+ "cards/cups_09_r.jpg": {
+  "bytes": 63862,
+  "size": [
+   280,
+   482
+  ]
+ },
+ "cards/cups_10.jpg": {
+  "bytes": 53383,
+  "size": [
+   280,
+   484
+  ]
+ },
+ "cards/cups_10_r.jpg": {
+  "bytes": 58329,
+  "size": [
+   280,
+   484
+  ]
+ },
+ "cards/cups_king.jpg": {
+  "bytes": 56343,
+  "size": [
+   280,
+   479
+  ]
+ },
+ "cards/cups_king_r.jpg": {
+  "bytes": 59762,
+  "size": [
+   280,
+   479
+  ]
+ },
+ "cards/cups_knight.jpg": {
+  "bytes": 54334,
+  "size": [
+   280,
+   484
+  ]
+ },
+ "cards/cups_knight_r.jpg": {
+  "bytes": 59012,
+  "size": [
+   280,
+   484
+  ]
+ },
+ "cards/cups_page.jpg": {
+  "bytes": 50245,
+  "size": [
+   280,
+   482
+  ]
+ },
+ "cards/cups_page_r.jpg": {
+  "bytes": 54371,
+  "size": [
+   280,
+   482
+  ]
+ },
+ "cards/cups_queen.jpg": {
+  "bytes": 60439,
+  "size": [
+   280,
+   482
+  ]
+ },
+ "cards/cups_queen_r.jpg": {
+  "bytes": 64813,
+  "size": [
+   280,
+   482
+  ]
+ },
+ "cards/major_00.jpg": {
+  "bytes": 55612,
+  "size": [
+   280,
+   469
+  ]
+ },
+ "cards/major_00_r.jpg": {
+  "bytes": 59436,
+  "size": [
+   280,
+   469
+  ]
+ },
+ "cards/major_01.jpg": {
+  "bytes": 59130,
+  "size": [
+   280,
+   485
+  ]
+ },
+ "cards/major_01_r.jpg": {
+  "bytes": 63252,
+  "size": [
+   280,
+   485
+  ]
+ },
+ "cards/major_02.jpg": {
+  "bytes": 61367,
+  "size": [
+   280,
+   481
+  ]
+ },
+ "cards/major_02_r.jpg": {
+  "bytes": 65131,
+  "size": [
+   280,
+   481
+  ]
+ },
+ "cards/major_03.jpg": {
+  "bytes": 68736,
+  "size": [
+   280,
+   478
+  ]
+ },
+ "cards/major_03_r.jpg": {
+  "bytes": 72481,
+  "size": [
+   280,
+   478
+  ]
+ },
+ "cards/major_04.jpg": {
+  "bytes": 62997,
+  "size": [
+   280,
+   481
+  ]
+ },
+ "cards/major_04_r.jpg": {
+  "bytes": 66886,
+  "size": [
+   280,
+   481
+  ]
+ },
+ "cards/major_05.jpg": {
+  "bytes": 66112,
+  "size": [
+   280,
+   482
+  ]
+ },
+ "cards/major_05_r.jpg": {
+  "bytes": 70065,
+  "size": [
+   280,
+   482
+  ]
+ },
+ "cards/major_06.jpg": {
+  "bytes": 66861,
+  "size": [
+   280,
+   479
+  ]
+ },
+ "cards/major_06_r.jpg": {
+  "bytes": 70413,
+  "size": [
+   280,
+   479
+  ]
+ },
+ "cards/major_07.jpg": {
+  "bytes": 65247,
+  "size": [
+   280,
+   483
+  ]
+ },
+ "cards/major_07_r.jpg": {
+  "bytes": 69745,
+  "size": [
+   280,
+   483
+  ]
+ },
+ "cards/major_08.jpg": {
+  "bytes": 53006,
+  "size": [
+   280,
+   482
+  ]
+ },
+ "cards/major_08_r.jpg": {
+  "bytes": 57314,
+  "size": [
+   280,
+   482
+  ]
+ },
+ "cards/major_09.jpg": {
+  "bytes": 45329,
+  "size": [
+   280,
+   478
+  ]
+ },
+ "cards/major_09_r.jpg": {
+  "bytes": 49453,
+  "size": [
+   280,
+   478
+  ]
+ },
+ "cards/major_10.jpg": {
+  "bytes": 64420,
+  "size": [
+   280,
+   486
+  ]
+ },
+ "cards/major_10_r.jpg": {
+  "bytes": 69059,
+  "size": [
+   280,
+   486
+  ]
+ },
+ "cards/major_11.jpg": {
+  "bytes": 63385,
+  "size": [
+   280,
+   482
+  ]
+ },
+ "cards/major_11_r.jpg": {
+  "bytes": 67479,
+  "size": [
+   280,
+   482
+  ]
+ },
+ "cards/major_12.jpg": {
+  "bytes": 51204,
+  "size": [
+   280,
+   492
+  ]
+ },
+ "cards/major_12_r.jpg": {
+  "bytes": 56063,
+  "size": [
+   280,
+   492
+  ]
+ },
+ "cards/major_13.jpg": {
+  "bytes": 64663,
+  "size": [
+   280,
+   483
+  ]
+ },
+ "cards/major_13_r.jpg": {
+  "bytes": 69489,
+  "size": [
+   280,
+   483
+  ]
+ },
+ "cards/major_14.jpg": {
+  "bytes": 66097,
+  "size": [
+   280,
+   486
+  ]
+ },
+ "cards/major_14_r.jpg": {
+  "bytes": 70154,
+  "size": [
+   280,
+   486
+  ]
+ },
+ "cards/major_15.jpg": {
+  "bytes": 56887,
+  "size": [
+   280,
+   493
+  ]
+ },
+ "cards/major_15_r.jpg": {
+  "bytes": 62024,
+  "size": [
+   280,
+   493
+  ]
+ },
+ "cards/major_16.jpg": {
+  "bytes": 57164,
+  "size": [
+   280,
+   484
+  ]
+ },
+ "cards/major_16_r.jpg": {
+  "bytes": 61961,
+  "size": [
+   280,
+   484
+  ]
+ },
+ "cards/major_17.jpg": {
+  "bytes": 59087,
+  "size": [
+   280,
+   482
+  ]
+ },
+ "cards/major_17_r.jpg": {
+  "bytes": 63523,
+  "size": [
+   280,
+   482
+  ]
+ },
+ "cards/major_18.jpg": {
+  "bytes": 60724,
+  "size": [
+   280,
+   483
+  ]
+ },
+ "cards/major_18_r.jpg": {
+  "bytes": 65561,
+  "size": [
+   280,
+   483
+  ]
+ },
+ "cards/major_19.jpg": {
+  "bytes": 67918,
+  "size": [
+   280,
+   482
+  ]
+ },
+ "cards/major_19_r.jpg": {
+  "bytes": 72396,
+  "size": [
+   280,
+   482
+  ]
+ },
+ "cards/major_20.jpg": {
+  "bytes": 65707,
+  "size": [
+   280,
+   482
+  ]
+ },
+ "cards/major_20_r.jpg": {
+  "bytes": 70512,
+  "size": [
+   280,
+   482
+  ]
+ },
+ "cards/major_21.jpg": {
+  "bytes": 65199,
+  "size": [
+   280,
+   483
+  ]
+ },
+ "cards/major_21_r.jpg": {
+  "bytes": 69547,
+  "size": [
+   280,
+   483
+  ]
+ },
+ "cards/pents_01.jpg": {
+  "bytes": 51822,
+  "size": [
+   280,
+   484
+  ]
+ },
+ "cards/pents_01_r.jpg": {
+  "bytes": 56678,
+  "size": [
+   280,
+   484
+  ]
+ },
+ "cards/pents_02.jpg": {
+  "bytes": 48402,
+  "size": [
+   280,
+   483
+  ]
+ },
+ "cards/pents_02_r.jpg": {
+  "bytes": 52593,
+  "size": [
+   280,
+   483
+  ]
+ },
+ "cards/pents_03.jpg": {
+  "bytes": 63448,
+  "size": [
+   280,
+   481
+  ]
+ },
+ "cards/pents_03_r.jpg": {
+  "bytes": 67364,
+  "size": [
+   280,
+   481
+  ]
+ },
+ "cards/pents_04.jpg": {
+  "bytes": 42754,
+  "size": [
+   280,
+   484
+  ]
+ },
+ "cards/pents_04_r.jpg": {
+  "bytes": 47468,
+  "size": [
+   280,
+   484
+  ]
+ },
+ "cards/pents_05.jpg": {
+  "bytes": 70223,
+  "size": [
+   280,
+   483
+  ]
+ },
+ "cards/pents_05_r.jpg": {
+  "bytes": 74665,
+  "size": [
+   280,
+   483
+  ]
+ },
+ "cards/pents_06.jpg": {
+  "bytes": 52451,
+  "size": [
+   280,
+   484
+  ]
+ },
+ "cards/pents_06_r.jpg": {
+  "bytes": 57328,
+  "size": [
+   280,
+   484
+  ]
+ },
+ "cards/pents_07.jpg": {
+  "bytes": 56436,
+  "size": [
+   280,
+   482
+  ]
+ },
+ "cards/pents_07_r.jpg": {
+  "bytes": 60904,
+  "size": [
+   280,
+   482
+  ]
+ },
+ "cards/pents_08.jpg": {
+  "bytes": 49773,
+  "size": [
+   280,
+   481
+  ]
+ },
+ "cards/pents_08_r.jpg": {
+  "bytes": 53094,
+  "size": [
+   280,
+   481
+  ]
+ },
+ "cards/pents_09.jpg": {
+  "bytes": 61809,
+  "size": [
+   280,
+   485
+  ]
+ },
+ "cards/pents_09_r.jpg": {
+  "bytes": 66040,
+  "size": [
+   280,
+   485
+  ]
+ },
+ "cards/pents_10.jpg": {
+  "bytes": 68336,
+  "size": [
+   280,
+   482
+  ]
+ },
+ "cards/pents_10_r.jpg": {
+  "bytes": 73003,
+  "size": [
+   280,
+   482
+  ]
+ },
+ "cards/pents_king.jpg": {
+  "bytes": 63420,
+  "size": [
+   280,
+   485
+  ]
+ },
+ "cards/pents_king_r.jpg": {
+  "bytes": 68080,
+  "size": [
+   280,
+   485
+  ]
+ },
+ "cards/pents_knight.jpg": {
+  "bytes": 49300,
+  "size": [
+   280,
+   483
+  ]
+ },
+ "cards/pents_knight_r.jpg": {
+  "bytes": 53672,
+  "size": [
+   280,
+   483
+  ]
+ },
+ "cards/pents_page.jpg": {
+  "bytes": 51059,
+  "size": [
+   280,
+   483
+  ]
+ },
+ "cards/pents_page_r.jpg": {
+  "bytes": 55680,
+  "size": [
+   280,
+   483
+  ]
+ },
+ "cards/pents_queen.jpg": {
+  "bytes": 72691,
+  "size": [
+   280,
+   484
+  ]
+ },
+ "cards/pents_queen_r.jpg": {
+  "bytes": 77098,
+  "size": [
+   280,
+   484
+  ]
+ },
+ "cards/swords_01.jpg": {
+  "bytes": 48917,
+  "size": [
+   280,
+   484
+  ]
+ },
+ "cards/swords_01_r.jpg": {
+  "bytes": 54375,
+  "size": [
+   280,
+   484
+  ]
+ },
+ "cards/swords_02.jpg": {
+  "bytes": 45677,
+  "size": [
+   280,
+   479
+  ]
+ },
+ "cards/swords_02_r.jpg": {
+  "bytes": 49080,
+  "size": [
+   280,
+   479
+  ]
+ },
+ "cards/swords_03.jpg": {
+  "bytes": 44471,
+  "size": [
+   280,
+   487
+  ]
+ },
+ "cards/swords_03_r.jpg": {
+  "bytes": 48183,
+  "size": [
+   280,
+   487
+  ]
+ },
+ "cards/swords_04.jpg": {
+  "bytes": 51609,
+  "size": [
+   280,
+   481
+  ]
+ },
+ "cards/swords_04_r.jpg": {
+  "bytes": 55586,
+  "size": [
+   280,
+   481
+  ]
+ },
+ "cards/swords_05.jpg": {
+  "bytes": 56060,
+  "size": [
+   280,
+   484
+  ]
+ },
+ "cards/swords_05_r.jpg": {
+  "bytes": 61864,
+  "size": [
+   280,
+   484
+  ]
+ },
+ "cards/swords_06.jpg": {
+  "bytes": 51924,
+  "size": [
+   280,
+   483
+  ]
+ },
+ "cards/swords_06_r.jpg": {
+  "bytes": 56845,
+  "size": [
+   280,
+   483
+  ]
+ },
+ "cards/swords_07.jpg": {
+  "bytes": 51746,
+  "size": [
+   280,
+   482
+  ]
+ },
+ "cards/swords_07_r.jpg": {
+  "bytes": 55403,
+  "size": [
+   280,
+   482
+  ]
+ },
+ "cards/swords_08.jpg": {
+  "bytes": 53754,
+  "size": [
+   280,
+   482
+  ]
+ },
+ "cards/swords_08_r.jpg": {
+  "bytes": 58185,
+  "size": [
+   280,
+   482
+  ]
+ },
+ "cards/swords_09.jpg": {
+  "bytes": 53253,
+  "size": [
+   280,
+   482
+  ]
+ },
+ "cards/swords_09_r.jpg": {
+  "bytes": 57469,
+  "size": [
+   280,
+   482
+  ]
+ },
+ "cards/swords_10.jpg": {
+  "bytes": 50746,
+  "size": [
+   280,
+   485
+  ]
+ },
+ "cards/swords_10_r.jpg": {
+  "bytes": 55178,
+  "size": [
+   280,
+   485
+  ]
+ },
+ "cards/swords_king.jpg": {
+  "bytes": 57575,
+  "size": [
+   280,
+   481
+  ]
+ },
+ "cards/swords_king_r.jpg": {
+  "bytes": 61453,
+  "size": [
+   280,
+   481
+  ]
+ },
+ "cards/swords_knight.jpg": {
+  "bytes": 60438,
+  "size": [
+   280,
+   483
+  ]
+ },
+ "cards/swords_knight_r.jpg": {
+  "bytes": 65274,
+  "size": [
+   280,
+   483
+  ]
+ },
+ "cards/swords_page.jpg": {
+  "bytes": 55994,
+  "size": [
+   280,
+   485
+  ]
+ },
+ "cards/swords_page_r.jpg": {
+  "bytes": 60978,
+  "size": [
+   280,
+   485
+  ]
+ },
+ "cards/swords_queen.jpg": {
+  "bytes": 55256,
+  "size": [
+   280,
+   486
+  ]
+ },
+ "cards/swords_queen_r.jpg": {
+  "bytes": 59461,
+  "size": [
+   280,
+   486
+  ]
+ },
+ "cards/wands_01.jpg": {
+  "bytes": 49227,
+  "size": [
+   280,
+   486
+  ]
+ },
+ "cards/wands_01_r.jpg": {
+  "bytes": 53586,
+  "size": [
+   280,
+   486
+  ]
+ },
+ "cards/wands_02.jpg": {
+  "bytes": 49911,
+  "size": [
+   280,
+   482
+  ]
+ },
+ "cards/wands_02_r.jpg": {
+  "bytes": 53762,
+  "size": [
+   280,
+   482
+  ]
+ },
+ "cards/wands_03.jpg": {
+  "bytes": 53434,
+  "size": [
+   280,
+   487
+  ]
+ },
+ "cards/wands_03_r.jpg": {
+  "bytes": 56915,
+  "size": [
+   280,
+   487
+  ]
+ },
+ "cards/wands_04.jpg": {
+  "bytes": 54191,
+  "size": [
+   280,
+   485
+  ]
+ },
+ "cards/wands_04_r.jpg": {
+  "bytes": 58362,
+  "size": [
+   280,
+   485
+  ]
+ },
+ "cards/wands_05.jpg": {
+  "bytes": 55499,
+  "size": [
+   280,
+   485
+  ]
+ },
+ "cards/wands_05_r.jpg": {
+  "bytes": 59691,
+  "size": [
+   280,
+   485
+  ]
+ },
+ "cards/wands_06.jpg": {
+  "bytes": 56599,
+  "size": [
+   280,
+   480
+  ]
+ },
+ "cards/wands_06_r.jpg": {
+  "bytes": 56853,
+  "size": [
+   280,
+   480
+  ]
+ },
+ "cards/wands_07.jpg": {
+  "bytes": 49753,
+  "size": [
+   280,
+   484
+  ]
+ },
+ "cards/wands_07_r.jpg": {
+  "bytes": 54135,
+  "size": [
+   280,
+   484
+  ]
+ },
+ "cards/wands_08.jpg": {
+  "bytes": 50926,
+  "size": [
+   280,
+   482
+  ]
+ },
+ "cards/wands_08_r.jpg": {
+  "bytes": 55696,
+  "size": [
+   280,
+   482
+  ]
+ },
+ "cards/wands_09.jpg": {
+  "bytes": 57117,
+  "size": [
+   280,
+   482
+  ]
+ },
+ "cards/wands_09_r.jpg": {
+  "bytes": 61644,
+  "size": [
+   280,
+   482
+  ]
+ },
+ "cards/wands_10.jpg": {
+  "bytes": 53101,
+  "size": [
+   280,
+   488
+  ]
+ },
+ "cards/wands_10_r.jpg": {
+  "bytes": 53211,
+  "size": [
+   280,
+   488
+  ]
+ },
+ "cards/wands_king.jpg": {
+  "bytes": 63132,
+  "size": [
+   280,
+   486
+  ]
+ },
+ "cards/wands_king_r.jpg": {
+  "bytes": 67133,
+  "size": [
+   280,
+   486
+  ]
+ },
+ "cards/wands_knight.jpg": {
+  "bytes": 58705,
+  "size": [
+   280,
+   482
+  ]
+ },
+ "cards/wands_knight_r.jpg": {
+  "bytes": 63338,
+  "size": [
+   280,
+   482
+  ]
+ },
+ "cards/wands_page.jpg": {
+  "bytes": 53611,
+  "size": [
+   280,
+   484
+  ]
+ },
+ "cards/wands_page_r.jpg": {
+  "bytes": 58802,
+  "size": [
+   280,
+   484
+  ]
+ },
+ "cards/wands_queen.jpg": {
+  "bytes": 63767,
+  "size": [
+   280,
+   480
+  ]
+ },
+ "cards/wands_queen_r.jpg": {
+  "bytes": 64030,
+  "size": [
+   280,
+   480
+  ]
+ }
+}
